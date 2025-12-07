@@ -1,0 +1,220 @@
+/* assets/css/style.css */
+
+/* Soft pastel palette */
+:root {
+  --bg: #f7fbfc;
+  --card: rgba(255, 255, 255, 0.85);
+  --muted: #8a8d93;
+  --accent1: #a9d6e5; /* soft blue */
+  --accent2: #f7cad0; /* soft pink */
+  --accent3: #ffe599; /* soft yellow */
+  --accent4: #c7f9cc; /* soft green */
+  --glass-blur: 10px;
+  --shadow: 0 6px 18px rgba(20, 20, 30, 0.06);
+}
+
+/* Page */
+body {
+  background: linear-gradient(135deg, #fffdfd 0%, #f3fbff 40%, #fff9f6 100%);
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial;
+  color: #213547;
+  padding-bottom: 60px;
+}
+
+/* Container card */
+.container-top {
+  max-width: 1100px;
+  margin: 36px auto 24px;
+  padding: 28px;
+  border-radius: 16px;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.85),
+    rgba(255, 255, 255, 0.7)
+  );
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(var(--glass-blur));
+  border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+/* Header */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.title {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.logo-dot {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: linear-gradient(
+    135deg,
+    var(--accent1),
+    var(--accent2),
+    var(--accent4)
+  );
+  box-shadow: 0 6px 20px rgba(165, 183, 201, 0.18);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 700;
+  transform: rotate(-8deg);
+}
+.h1 {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+/* Controls */
+.controls {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.btn-ghost {
+  background: transparent;
+  border: 1px dashed rgba(120, 130, 140, 0.12);
+  padding: 8px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.22s ease;
+}
+.btn-ghost:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow);
+}
+
+.btn-primary-gradient {
+  background: linear-gradient(90deg, var(--accent1), var(--accent2));
+  border: none;
+  color: #123;
+  padding: 8px 14px;
+  border-radius: 12px;
+  font-weight: 700;
+  box-shadow: 0 8px 25px rgba(170, 200, 210, 0.12);
+  transition: transform 0.18s ease;
+}
+.btn-primary-gradient:hover {
+  transform: translateY(-3px) scale(1.02);
+}
+
+/* Search */
+.search {
+  flex: 1;
+}
+.input-search {
+  width: 320px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(120, 130, 140, 0.12);
+  background: rgba(255, 255, 255, 0.9);
+  transition: box-shadow 0.12s ease;
+}
+.input-search:focus {
+  box-shadow: 0 6px 20px rgba(170, 200, 210, 0.12);
+  outline: none;
+}
+
+/* Card grid */
+.grid {
+  margin-top: 18px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+}
+.book-card {
+  background: var(--card);
+  border-radius: 14px;
+  padding: 14px;
+  box-shadow: 0 8px 30px rgba(30, 40, 50, 0.04);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  overflow: hidden;
+}
+.book-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 45px rgba(30, 40, 50, 0.06);
+}
+
+/* book cover mock */
+.cover {
+  height: 120px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--accent2), var(--accent1));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #123;
+  font-weight: 700;
+  font-size: 18px;
+  margin-bottom: 12px;
+  box-shadow: 0 6px 18px rgba(140, 160, 180, 0.08);
+}
+
+/* meta */
+.meta {
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+.judul {
+  font-weight: 700;
+  font-size: 16px;
+  margin-bottom: 6px;
+  color: #0f2b3a;
+}
+
+/* actions */
+.card-actions {
+  display: flex;
+  gap: 8px;
+}
+.action-btn {
+  flex: 1;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.12s ease;
+}
+.action-btn:hover {
+  transform: translateY(-3px);
+}
+.btn-edit {
+  background: linear-gradient(90deg, #fff7fb, #f0f7ff);
+  color: #8b5cf6;
+  border: 1px solid rgba(140, 90, 255, 0.08);
+}
+.btn-delete {
+  background: linear-gradient(90deg, #ffeaea, #fff1f3);
+  color: #f43f5e;
+  border: 1px solid rgba(244, 63, 94, 0.07);
+}
+
+/* empty state */
+.empty {
+  text-align: center;
+  padding: 30px;
+  color: var(--muted);
+}
+
+/* responsive */
+@media (max-width: 720px) {
+  .input-search {
+    width: 100%;
+  }
+  .container-top {
+    margin: 18px;
+    padding: 18px;
+  }
+}
